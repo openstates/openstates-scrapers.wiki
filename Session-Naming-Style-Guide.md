@@ -1,1 +1,1 @@
-moved to https://github.com/openstates/meta/wiki/Session-Naming-Style-Guide
+moved to http://docs.openstates.org/en/latest/policies/index.html
