@@ -1,1 +1,0 @@
-moved to http://docs.openstates.org/en/latest/policies/categorization.html
